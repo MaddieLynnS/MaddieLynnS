@@ -1,7 +1,5 @@
 # Maddie Smith :)
 
-Hello, GitHub! 👋
-
  Welcome to my GitHub profile!
 I'm Maddie Smith, and I'm a student at Brigham Young University-Idaho majoring in computer science. I like coding, doing logic puzzles, working hard, playing board games, and spending time with my family!
 
